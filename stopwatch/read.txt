@@ -1,0 +1,4 @@
+chmod +x stopwatch.py
+
+
+run './stopwatch.py' without the ' to run the file!
