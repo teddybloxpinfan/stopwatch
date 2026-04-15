@@ -18,4 +18,4 @@ while True:
 	timespent = timespent + 0.1
 	time.sleep(0.1)
 	clear()
-	print("Your timer laster for " + str(timespent) + " seconds!")
+	print("Your timer lasted for " + str(timespent) + " seconds!")
